@@ -2,8 +2,6 @@
 
 Windows console tool that applies a [bsdiff](https://www.daemonology.net/bsdiff/) patch to an executable. `bspatch.exe` is embedded, so the compiled exe needs nothing else.
 
-[![download](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTQ3dWJvM2FmbGw4aDFpeWJsdndkbGt2aHNvNXYwZWNwZGZveTg0OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/M8XjiywvziIq2cSU8k/giphy.gif)](https://github.com/honeybugserial/picklepatcher/releases/tag/latest)
-
 **[Download Pickle Patcher](https://github.com/honeybugserial/picklepatcher/releases/tag/latest)**
 
 ## Requirements
