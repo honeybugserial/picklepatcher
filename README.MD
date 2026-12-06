@@ -2,6 +2,8 @@
 
 Windows console tool that applies a [bsdiff](https://www.daemonology.net/bsdiff/) patch to an executable. `bspatch.exe` is embedded, so the compiled exe needs nothing else.
 
+[download here](https://github.com/honeybugserial/picklepatcher/releases/tag/latest)
+
 ## Requirements
 
 - Windows
